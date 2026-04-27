@@ -1,0 +1,3 @@
+[submodule "shop-api-spring"]
+	path = shop-api-spring
+	url = https://github.com/AmirZhaboev/shop-api-spring.git
