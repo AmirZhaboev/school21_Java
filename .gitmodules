@@ -4,3 +4,6 @@
 [submodule "java-core-projects"]
 	path = java-core-projects
 	url = https://github.com/AmirZhaboev/java-core-projects.git
+[submodule "tic-tac-toe-api"]
+	path = tic-tac-toe-api
+	url = https://github.com/AmirZhaboev/tic-tac-toe-api.git
