@@ -1,3 +1,6 @@
 [submodule "shop-api-spring"]
 	path = shop-api-spring
 	url = https://github.com/AmirZhaboev/shop-api-spring.git
+[submodule "java-core-projects"]
+	path = java-core-projects
+	url = https://github.com/AmirZhaboev/java-core-projects.git
